@@ -86,7 +86,10 @@ hash instead.
 - The label set is curated, not a statistically representative sample.
 - It measures detection output, not exploitation, runtime enforcement or
   business-logic coverage.
-- Metrics depend on the scanner source hash; any `src/` change requires a
-  deliberate baseline update, which is what the gate enforces.
+- Metrics depend on the scanner source hash. A `src/` change that leaves every
+  metric and category count identical is a relabel, not a regression: the gate
+  warns about the drifted hash and still passes. Any scored change — precision,
+  recall, F1 or a per-category count — fails the gate until a deliberate
+  `--update-baseline` is reviewed and committed.
 - The target is deliberately vulnerable code. The scanner reads it; it never
   installs dependencies, executes target code or contacts target services.

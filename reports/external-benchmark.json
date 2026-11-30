@@ -3,8 +3,8 @@
   "benchmark": "vibeguard-external-v1",
   "scanner": {
     "name": "@yagyeshvyas/vibeguard",
-    "version": "1.14.0",
-    "sourceHash": "git:5801f9c3de5fbc6e9c517f640993e7f5c02ce52d:2f6a143f9d273f46a7a89120e1f1c4e33fb0353f"
+    "version": "1.16.0",
+    "sourceHash": "git:e99b7e6ed21181d7033e020cd2977b0d7876440f:3c0ced47ddf24074670adc7cf1a1c8f8d484f22a"
   },
   "environment": {
     "node": "v24.14.0",
